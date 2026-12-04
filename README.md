@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Hash Table
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0008-string-to-integer-atoi) |
 | [0032-longest-valid-parentheses](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0071-simplify-path) |
+| [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1143-longest-common-subsequence) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0155-min-stack) |
+| [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
