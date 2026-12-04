@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0160-intersection-of-two-linked-lists) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1143-longest-common-subsequence) |
 | [2390-removing-stars-from-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2390-removing-stars-from-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
