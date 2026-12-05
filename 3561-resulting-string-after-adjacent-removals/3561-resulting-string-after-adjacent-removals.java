@@ -1,5 +1,4 @@
 
-import java.util.*;
 
 class Solution {
     public String resultingString(String s) {
