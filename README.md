@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0725-split-linked-list-in-parts) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
+| [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 | [2390-removing-stars-from-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -160,8 +164,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
+| [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
+| [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
