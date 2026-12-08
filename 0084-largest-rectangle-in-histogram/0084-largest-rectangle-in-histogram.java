@@ -1,42 +1,31 @@
-
 class Solution {
-
     static void findprevsmaller(int heights[], int prev[]) {
         Deque<Integer> st = new ArrayDeque<>();
-
         for (int i = 0; i < heights.length; i++) {
-
             while (!st.isEmpty() &&
                    heights[st.peek()] >= heights[i]) {
                 st.pop();
             }
-
             if (st.isEmpty()) {
                 prev[i] = -1;
             } else {
                 prev[i] = st.peek();
             }
-
             st.push(i);
         }
     }
-
     static void findnextsmaller(int heights[], int next[]) {
         Deque<Integer> st = new ArrayDeque<>();
-
         for (int i = heights.length - 1; i >= 0; i--) {
-
             while (!st.isEmpty() &&
                    heights[st.peek()] >= heights[i]) {
                 st.pop();
             }
-
             if (st.isEmpty()) {
                 next[i] = heights.length;
             } else {
                 next[i] = st.peek();
             }
-
             st.push(i);
         }
     }
