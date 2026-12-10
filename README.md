@@ -178,11 +178,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 ## Range Minimum/Maximum Query
 |  |
@@ -196,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2256-minimum-average-difference) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
