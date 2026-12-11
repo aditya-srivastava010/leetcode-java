@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Greedy
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2256-minimum-average-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Indexed Tree
 |  |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 | [2390-removing-stars-from-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 ## Bracket Sequences
 |  |
 | ------- |
