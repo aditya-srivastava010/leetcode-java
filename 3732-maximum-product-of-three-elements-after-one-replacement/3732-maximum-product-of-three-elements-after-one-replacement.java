@@ -1,18 +1,15 @@
-
 class Solution {
     public long maxProduct(int[] nums) {
-        int n = nums.length;
-
-        int arr[] = new int[n];
-
-        for (int i = 0; i < n; i++) {
-            arr[i] = Math.abs(nums[i]);
+        long a = 0, b = 0;  // the largest and the second largest |x|
+        for (int x : nums) {
+            x = Math.abs(x);
+            if (x > a) {
+                b = a;
+                a = x;
+            } else if (x > b) {
+                b = x;
+            }
         }
-
-        Arrays.sort(arr);
-
-        long mul = (long) arr[n-1] * arr[n-2] * 100000;
-
-        return mul;
+        return a * b * 100_000;
     }
 }
