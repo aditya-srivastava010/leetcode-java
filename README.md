@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Greedy
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2256-minimum-average-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Indexed Tree
 |  |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0628-maximum-product-of-three-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
