@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0032-longest-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0085-maximal-rectangle) |
 | [1143-longest-common-subsequence](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1143-longest-common-subsequence) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Longest Common Subsequence
 |  |
 | ------- |
