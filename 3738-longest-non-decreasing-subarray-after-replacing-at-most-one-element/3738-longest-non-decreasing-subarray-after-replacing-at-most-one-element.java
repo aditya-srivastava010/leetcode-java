@@ -1,45 +1,37 @@
-
 class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
 
-        int[] left = new int[n];
-        int[] right = new int[n];
+        int prevSubarrayLen = 0;
+        int i = 0;
 
-        Arrays.fill(left, 1);
-        Arrays.fill(right, 1);
+        int result = 1;
 
-        // 1. Prefix: Non-decreasing subarray ending at i
-        for (int i = 1; i < n; i++) {
-            if (nums[i] >= nums[i-1]) {
-                left[i] = left[i-1] + 1;
+        while (i < n) {
+            int j = i;
+            while (j + 1 < n && nums[j] <= nums[j + 1])
+                j++;
+
+            int len = j - i + 1;
+
+            // Case 1: Increase by +1
+            result = Math.max(result, Math.min(len + 1, n));
+
+            // Case 2: explore merging
+            if (i >= 2) {
+                boolean changeLeft = (nums[i - 2] <= nums[i]);
+
+                boolean changeCurr = (i + 1 < n) && (nums[i - 1] <= nums[i + 1]);
+
+                if (changeLeft || changeCurr) {
+                    result = Math.max(result, prevSubarrayLen + len);
+                }
             }
+
+            prevSubarrayLen = len;
+            i = j + 1;
         }
 
-        // 2. Suffix: Non-decreasing subarray starting at i
-        for (int i = n-2; i >= 0; i--) {
-            if (nums[i] <= nums[i+1]) {
-                right[i] = right[i+1] + 1;
-            }
-        }
-
-        int ans = 1;
-
-        for (int i = 0; i < n; i++) {
-
-            int a = (i > 0) ? left[i-1] : 0;
-            int b = (i < n-1) ? right[i+1] : 0;
-
-            if (i > 0 && i < n-1 &&
-                nums[i-1] > nums[i+1]) {
-
-                ans = Math.max(ans, Math.max(a+1, b+1));
-
-            } else {
-                ans = Math.max(ans, a+b+1);
-            }
-        }
-
-        return ans;
+        return result;
     }
 }
