@@ -1,16 +1,12 @@
 class Solution {
     public int calculate(String s) {
-        Stack<Integer> st = new Stack<>();
+       Deque<Integer> st = new ArrayDeque<>();
         int number = 0;
         int result = 0;
         int sign = 1;
-
         for (int i = 0; i < s.length(); i++) {
-
             if (Character.isDigit(s.charAt(i))) {
-
                 number = 10 * number + (s.charAt(i) - '0');
-
             } 
             else if (s.charAt(i) == '+') {
 
