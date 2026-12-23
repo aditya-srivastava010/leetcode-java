@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0002-add-two-numbers) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0628-maximum-product-of-three-numbers) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0085-maximal-rectangle) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0239-sliding-window-maximum](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0239-sliding-window-maximum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0155-min-stack) |
 | [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0735-asteroid-collision](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0735-asteroid-collision) |
