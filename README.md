@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0160-intersection-of-two-linked-lists) |
+| [2262-total-appeal-of-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1143-longest-common-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2262-total-appeal-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2390-removing-stars-from-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0032-longest-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0085-maximal-rectangle) |
 | [1143-longest-common-subsequence](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1143-longest-common-subsequence) |
+| [2262-total-appeal-of-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2262-total-appeal-of-a-string) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Longest Common Subsequence
 |  |
