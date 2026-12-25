@@ -1,39 +1,28 @@
 class MinStack {
 
-    Stack<Integer> s = new Stack<>();
-    Stack<Integer> st = new Stack<>();
+    Stack<Integer> s = new Stack<>();       // Normal Stack
+    Stack<Integer> minSt = new Stack<>();   // Min Stack
 
-    // Push operation
     public void push(int val) {
         s.push(val);
 
-        if (st.isEmpty() || val <= st.peek()) {
-            st.push(val);
+        if (minSt.isEmpty() || val <= minSt.peek()) {
+            minSt.push(val);
         }
     }
 
-    // Pop operation
     public void pop() {
-        if (s.isEmpty()) return;
-
-        if (s.peek().equals(st.peek())) {
-            st.pop();
+        if (s.peek().equals(minSt.peek())) {
+            minSt.pop();
         }
-
         s.pop();
     }
 
-    // Get top element
     public int top() {
-        if (s.isEmpty()) return -1;
-
-        return s.peek();
+        return s.isEmpty() ? -1 : s.peek();
     }
 
-    // Get minimum element
     public int getMin() {
-        if (st.isEmpty()) return -1;
-
-        return st.peek();
+        return minSt.isEmpty() ? -1 : minSt.peek();
     }
 }
