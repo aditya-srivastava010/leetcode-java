@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0160-intersection-of-two-linked-lists) |
+| [0895-maximum-frequency-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0895-maximum-frequency-stack) |
 | [2262-total-appeal-of-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0402-remove-k-digits) |
 | [0735-asteroid-collision](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0739-daily-temperatures) |
+| [0895-maximum-frequency-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0155-min-stack) |
+| [0895-maximum-frequency-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
@@ -268,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0319-bulb-switcher) |
+## Ordered Set
+|  |
+| ------- |
+| [0895-maximum-frequency-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0895-maximum-frequency-stack) |
 <!---LeetCode Topics End-->
