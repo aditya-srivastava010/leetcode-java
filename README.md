@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0895-maximum-frequency-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0895-maximum-frequency-stack) |
+| [1172-dinner-plate-stacks](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1172-dinner-plate-stacks) |
 | [2262-total-appeal-of-a-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya-srivastava010/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1172-dinner-plate-stacks](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1172-dinner-plate-stacks) |
 | [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/aditya-srivastava010/leetcode-java/tree/master/2104-sum-of-subarray-ranges) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0933-number-of-recent-calls) |
+| [1172-dinner-plate-stacks](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1172-dinner-plate-stacks) |
 | [1472-design-browser-history](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
@@ -259,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/aditya-srivastava010/leetcode-java/tree/master/0239-sliding-window-maximum) |
+| [1172-dinner-plate-stacks](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1172-dinner-plate-stacks) |
 ## Monotonic Queue
 |  |
 | ------- |
