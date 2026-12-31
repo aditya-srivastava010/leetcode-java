@@ -318,4 +318,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1201-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/aditya-srivastava010/leetcode-java/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
