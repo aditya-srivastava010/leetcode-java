@@ -1,24 +1,19 @@
+import java.util.TreeSet;
+
 class Solution {
     public int secondHighest(String s) {
-        HashSet<Integer> set = new HashSet<>();
+        TreeSet<Integer> set = new TreeSet<>();
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
             if (Character.isDigit(ch)) {
-                int digit = ch - '0';
-                set.add(digit);
+                set.add(ch - '0');
             }
         }
-
-        int largest = -1;
-        int secl= -1;
-        for (int key : set) {
-            if (key > largest) {
-                secl = largest;
-                largest = key;
-            } else if (key > secl && key < largest) {
-                secl= key;
-            }
+        
+        if (set.size() < 2) {
+            return -1;
         }
-        return secl;
+        
+        return set.lower(set.last());
     }
 }
