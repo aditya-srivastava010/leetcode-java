@@ -1,5 +1,3 @@
-import java.util.HashMap;
-
 class Solution {
     public int secondHighest(String s) {
         HashMap<Integer, Integer> map = new HashMap<>();
@@ -13,17 +11,15 @@ class Solution {
         }
 
         int largest = -1;
-        int secondLargest = -1;
-
+        int secl= -1;
         for (int key : map.keySet()) {
             if (key > largest) {
-                secondLargest = largest;
+                secl = largest;
                 largest = key;
-            } else if (key > secondLargest && key < largest) {
-                secondLargest = key;
+            } else if (key > secl && key < largest) {
+                secl= key;
             }
         }
-
-        return secondLargest;
+        return secl;
     }
 }
