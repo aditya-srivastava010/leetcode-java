@@ -1,4 +1,3 @@
-import java.util.TreeSet;
 
 class Solution {
     public int secondHighest(String s) {
